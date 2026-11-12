@@ -1,0 +1,24 @@
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# User-specific config (copy config_template.R to config.R and edit locally)
+config.R
+
+# Data outputs - not tracked
+data/output/
+output_spectra_data/
+*.asd
+*.sig
+
+# Raw and processed data files except correction tables
+*.xlsx
+
+# renv - ignore library but commit lockfile for reproducibility
+renv/library/
+renv/.cache/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+dryspecID,remeasure_folder,original_folder,which_to_keep,keep_folder,remove_folder,why_remeasured,combine_remove
+1634,20250717_Jude,20250527_Micah,original,20250527_Micah,20250717_Jude,"red edge slope, maintained in remeasure",1634/20250717_Jude
+1147,20250717_Jude,20250530_Ji,orignal,20250530_Ji,20250717_Jude,"high visible reflection, maintained in remeasure",1147/20250717_Jude
+1112,20250717_Jude,20250530_Micah,original,20250530_Micah,20250717_Jude,"red edge slope, maintained in remeasure",1112/20250717_Jude
+2249,20250717_Jude,20250606_Mason,original,20250606_Mason,20250717_Jude,,2249/20250717_Jude
+2249_n,20250717_Jude,20250606_Mason,original,20250606_Mason,20250717_Jude,"funny SWIR absorption in both regular and n, maintained in remeasured",2249_n/20250717_Jude
+2339,20250717_Jude,20250610_Micah,original,20250610_Micah,20250717_Jude,"red edge dip, still present",2339/20250717_Jude
+1056,20250717_Jude,20250529_Micah,remeasure,20250717_Jude,20250529_Micah,differences between VN spectra,1056/20250529_Micah
+1785,20250717_Jude,20250627_Echo,remeasure,20250717_Jude,20250627_Echo,differences between VN spectra,1785/20250627_Echo
+2259,20250717_Jude,20250606_Mason,remeasure,20250717_Jude,20250606_Mason,differences between VN spectra,2259/20250606_Mason
+2290,20250717_Jude,20250609_Jude,remeasure,20250717_Jude,20250609_Jude,,2290/20250609_Jude
+2290_x_nm,20250717_Jude,20250609_Jude,remeasure,20250717_Jude,20250609_Jude,bad SWIR reading,2290_x_nm/20250609_Jude
+2308,20250717_Jude,20250609_Jude,remeasure,20250717_Jude,20250609_Jude,funny SWIR absorption,2308/20250609_Jude
+2515,20250630_Echo,20250616_Echo,remeasure,20250630_Echo,20250616_Echo,failing SWIR sensor on original instrument,2515/20250616_Echo
