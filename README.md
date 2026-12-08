@@ -41,4 +41,4 @@ Code: see `LICENSE`.
 
 ## Citation
 
-[Graves, Sarah] (2026). AVUELO oven-dried leaf spectra processing code (v1.0.0). [https://github.com/sjgraves/avuelo-dryspec-processing]
+Sarah Graves. (2026). sjgraves/avuelo-dryspec-processing: Initial release (Version v1.0.0). Zenodo. https://doi.org/10.5281/ZENODO.24987720
