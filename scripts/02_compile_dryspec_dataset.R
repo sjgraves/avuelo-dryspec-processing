@@ -80,6 +80,26 @@ df[fix, c("Raw_File_Name", "sample_name")]  # every rename, before -> after
 stopifnot(all(df$dryspecID[fix] == renames$updated_dryspecID[hit[fix]]))
 row_counts["after_renaming"] <- nrow(df)    # should equal previous step
 
+## 4a. Correct SampleID for digit-encoded subsamples ----
+# For sample 1621, two alternative 4-digit codes were used to record subsample
+# identity in the SampleID position of the filename: 9621 and 6621. These are
+# not real SampleIDs — the correct SampleID is 1621. DryspecName and DryspecID
+# are preserved as-is to maintain links to chemistry and other datasets.
+digit_subsample_fix <- data.frame(
+  parsed_SampleID = as.integer(c(9621, 6621)),
+  correct_SampleID = as.integer(1621)
+)
+
+fix_rows <- df$SampleID %in% digit_subsample_fix$parsed_SampleID
+if (any(fix_rows)) {
+  df$SampleID[fix_rows] <- digit_subsample_fix$correct_SampleID[
+    match(df$SampleID[fix_rows], digit_subsample_fix$parsed_SampleID)
+  ]
+  message(sprintf("SampleID corrected for %d rows (9621/6621 -> 1621).", sum(fix_rows)))
+} else {
+  warning("digit_subsample_fix: no rows matched 9621 or 6621 — check if parse changed.")
+}
+
 ## 5. Checks ----
 stopifnot(!anyDuplicated(df$sample_name))   # each published name is unique
 
